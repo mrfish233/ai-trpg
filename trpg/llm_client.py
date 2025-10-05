@@ -60,7 +60,7 @@ class OpenAIClient(BaseLLMClient):
 
 
 class GroqClient(BaseLLMClient):
-    def __init__(self, api_key: str, model: str = "llama-3.1-70b-versatile") -> None:
+    def __init__(self, api_key: str, model: str = "openai/gpt-oss-20b") -> None:
         if Groq is None:
             raise RuntimeError("groq package not installed")
         self._client = Groq(api_key=api_key)
