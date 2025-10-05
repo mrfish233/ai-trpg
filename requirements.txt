@@ -1,8 +1,7 @@
 # Core requirements
-# Note: tkinter is usually included with Python
+# Note: tkinter is usually included with Python (install via your OS package manager if missing)
 
 # Optional: For LLM-powered Game Master features
 openai>=1.0.0
 
-# The program will work without openai installed,
-# but will use fallback content generation instead of AI
+# The program will work without openai installed; it will use fallback content generation instead of AI
