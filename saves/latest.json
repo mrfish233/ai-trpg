@@ -1,0 +1,205 @@
+{
+  "saved_at": "2025-10-05T12:59:46.675588+00:00",
+  "state": {
+    "players": {
+      "Aria Moonblade": {
+        "name": "Aria Moonblade",
+        "level": 3,
+        "character_class": "Ranger",
+        "abilities": {
+          "strength": 12,
+          "dexterity": 16,
+          "constitution": 13,
+          "intelligence": 11,
+          "wisdom": 14,
+          "charisma": 10
+        },
+        "stats": {
+          "hp": 24,
+          "mana": 8,
+          "ac": 15
+        },
+        "dice_pool": [
+          "d20",
+          "d8"
+        ],
+        "items": [
+          "Longbow",
+          "Twin Daggers",
+          "Cloak of Feathers"
+        ],
+        "spells": [
+          "Hunter's Mark"
+        ],
+        "traits": [
+          "Keen Sight",
+          "Beast Whisperer"
+        ],
+        "status_effects": []
+      },
+      "Borin Emberforge": {
+        "name": "Borin Emberforge",
+        "level": 4,
+        "character_class": "Cleric",
+        "abilities": {
+          "strength": 14,
+          "dexterity": 10,
+          "constitution": 16,
+          "intelligence": 12,
+          "wisdom": 17,
+          "charisma": 13
+        },
+        "stats": {
+          "hp": 34,
+          "mana": 14,
+          "ac": 18
+        },
+        "dice_pool": [
+          "d20",
+          "d12"
+        ],
+        "items": [
+          "Warhammer",
+          "Shield of Dawn",
+          "Healing Kit"
+        ],
+        "spells": [
+          "Cure Wounds",
+          "Guiding Bolt",
+          "Sanctuary"
+        ],
+        "traits": [
+          "Aura of Warmth",
+          "Stone Resilience"
+        ],
+        "status_effects": []
+      }
+    },
+    "history": [
+      {
+        "timestamp": "2025-10-05T11:18:01.816666+00:00",
+        "speaker": "GM",
+        "message": "A hush falls over the half-sunken archive moments before Captain Myria reveals an unsettling truth.",
+        "metadata": {
+          "provider": "stub"
+        }
+      },
+      {
+        "timestamp": "2025-10-05T11:28:30.003025+00:00",
+        "speaker": "Aria Moonblade",
+        "message": "asks who is captain Myria",
+        "metadata": {}
+      },
+      {
+        "timestamp": "2025-10-05T11:28:30.025096+00:00",
+        "speaker": "GM",
+        "message": "The air crackles with latent magic as the half-sunken archive becomes the stage for an unexpected twist.",
+        "metadata": {
+          "provider": "stub",
+          "event_id": "97384d69-a88c-4b54-b80e-3b21b2c20ed9"
+        }
+      },
+      {
+        "timestamp": "2025-10-05T11:28:30.036040+00:00",
+        "speaker": "GM",
+        "message": "Low torchlight paints uneasy shadows across Verdant Spire, where whispers of fading sigils echo.",
+        "metadata": {
+          "prompt": "Scene context:\n- Actor: Aria Moonblade (Level 3 Ranger)\n- Action: asks who is captain Myria\n- Ability focus: general skill\n- DC: 10\nRespond with a short setup for the dice roll."
+        }
+      },
+      {
+        "timestamp": "2025-10-05T11:28:40.938634+00:00",
+        "speaker": "Aria Moonblade",
+        "message": "Rolled d20: [1]",
+        "metadata": {
+          "roll_total": 1
+        }
+      },
+      {
+        "timestamp": "2025-10-05T11:28:40.942253+00:00",
+        "speaker": "GM",
+        "message": "The attempt falters, and Resolve must improvise quickly as looming betrayal closes in.",
+        "metadata": {
+          "success": false,
+          "roll_total": 1
+        }
+      },
+      {
+        "timestamp": "2025-10-05T11:36:16.003227+00:00",
+        "speaker": "Borin Emberforge",
+        "message": "heal",
+        "metadata": {}
+      },
+      {
+        "timestamp": "2025-10-05T11:36:16.018454+00:00",
+        "speaker": "GM",
+        "message": "The air crackles with latent magic as Verdant Spire becomes the stage for an unexpected twist.",
+        "metadata": {
+          "provider": "stub",
+          "event_id": "954c4bac-2c59-4ac2-b839-9cd6d5c8db8c"
+        }
+      },
+      {
+        "timestamp": "2025-10-05T11:36:16.047166+00:00",
+        "speaker": "GM",
+        "message": "A hush falls over Verdant Spire moments before the spectral twins reveals an unsettling truth.",
+        "metadata": {
+          "prompt": "Scene context:\n- Actor: Borin Emberforge (Level 4 Cleric)\n- Action: heal\n- Ability focus: wisdom\n- DC: 9\nRespond with a short setup for the dice roll."
+        }
+      },
+      {
+        "timestamp": "2025-10-05T12:32:06.508503+00:00",
+        "speaker": "Borin Emberforge",
+        "message": "Rolled d20: [6]",
+        "metadata": {
+          "roll_total": 6
+        }
+      },
+      {
+        "timestamp": "2025-10-05T12:32:06.508620+00:00",
+        "speaker": "GM",
+        "message": "Resolve narrowly succeeds, turning the tide while a cloaked stranger watches in disbelief.",
+        "metadata": {
+          "success": true,
+          "roll_total": 9
+        }
+      },
+      {
+        "timestamp": "2025-10-05T12:33:42.003585+00:00",
+        "speaker": "Borin Emberforge",
+        "message": "test",
+        "metadata": {}
+      }
+    ],
+    "events": [
+      {
+        "id": "97384d69-a88c-4b54-b80e-3b21b2c20ed9",
+        "title": "The air crackles with latent magic as the half-sunken archive becomes the stage ",
+        "description": "The air crackles with latent magic as the half-sunken archive becomes the stage for an unexpected twist.",
+        "npcs": [
+          "The"
+        ],
+        "difficulty": "Standard",
+        "timestamp": "2025-10-05T11:28:30.025048+00:00"
+      },
+      {
+        "id": "954c4bac-2c59-4ac2-b839-9cd6d5c8db8c",
+        "title": "The air crackles with latent magic as Verdant Spire becomes the stage for an une",
+        "description": "The air crackles with latent magic as Verdant Spire becomes the stage for an unexpected twist.",
+        "npcs": [
+          "The",
+          "Verdant",
+          "Spire"
+        ],
+        "difficulty": "Standard",
+        "timestamp": "2025-10-05T11:36:16.018422+00:00"
+      }
+    ],
+    "pending_roll": null,
+    "difficulty_factor": 1.0,
+    "recent_outcomes": [
+      false,
+      true
+    ]
+  }
+}

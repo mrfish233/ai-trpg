@@ -1,0 +1,35 @@
+{"timestamp": "2025-10-05T11:18:01.799583+00:00", "type": "session", "payload": {"status": "new", "players": ["Aria Moonblade", "Borin Emberforge"]}}
+{"timestamp": "2025-10-05T11:18:01.816676+00:00", "type": "scene", "payload": {"prompt": "Craft a scene opener for a tabletop RPG session featuring the following party: Aria Moonblade (Lv 3 Ranger), Borin Emberforge (Lv 4 Cleric). Highlight sensory details and introduce an immediate hook.", "response": "A hush falls over the half-sunken archive moments before Captain Myria reveals an unsettling truth."}}
+{"timestamp": "2025-10-05T11:18:08.060485+00:00", "type": "autosave", "payload": {"path": "D:\\repo\\trpg\\saves\\latest.json"}}
+{"timestamp": "2025-10-05T11:25:24.129255+00:00", "type": "session", "payload": {"status": "loaded", "source": "latest.json"}}
+{"timestamp": "2025-10-05T11:28:30.025131+00:00", "type": "event", "payload": {"prompt": "Based on the recent story beat, propose the next dramatic event.\nLatest scene: asks who is captain Myria\nIdentify involved NPCs and stakes. Keep it under 5 sentences.", "response": "The air crackles with latent magic as the half-sunken archive becomes the stage for an unexpected twist.", "event_id": "97384d69-a88c-4b54-b80e-3b21b2c20ed9"}}
+{"timestamp": "2025-10-05T11:28:30.036051+00:00", "type": "roll_request", "payload": {"actor": "Aria Moonblade", "action": "asks who is captain Myria", "ability": null, "dice": "d20", "base_dc": 10, "adjusted_dc": 10, "difficulty_factor": 1.0, "narrative": "Low torchlight paints uneasy shadows across Verdant Spire, where whispers of fading sigils echo."}}
+{"timestamp": "2025-10-05T11:28:30.044366+00:00", "type": "player_action", "payload": {"character": "Aria Moonblade", "action": "asks who is captain Myria", "event": "97384d69-a88c-4b54-b80e-3b21b2c20ed9", "dice": "d20"}}
+{"timestamp": "2025-10-05T11:28:40.942264+00:00", "type": "roll_resolution", "payload": {"character": "Aria Moonblade", "roll": 1, "modifier": 0, "total": 1, "dc": 10, "success": false, "difficulty_factor": 1.1, "difficulty_delta": 0.10000000000000009, "response": "The attempt falters, and Resolve must improvise quickly as looming betrayal closes in."}}
+{"timestamp": "2025-10-05T11:28:40.957806+00:00", "type": "dice_roll", "payload": {"character": "Aria Moonblade", "notation": "d20", "rolls": [1], "total": 1, "success": false}}
+{"timestamp": "2025-10-05T11:30:33.724302+00:00", "type": "free_roll", "payload": {"notation": "d12", "rolls": [10], "total": 10}}
+{"timestamp": "2025-10-05T11:30:42.560255+00:00", "type": "free_roll", "payload": {"notation": "d12", "rolls": [10], "total": 10}}
+{"timestamp": "2025-10-05T11:30:42.706611+00:00", "type": "free_roll", "payload": {"notation": "d12", "rolls": [3], "total": 3}}
+{"timestamp": "2025-10-05T11:30:43.075714+00:00", "type": "free_roll", "payload": {"notation": "d10", "rolls": [1], "total": 1}}
+{"timestamp": "2025-10-05T11:30:44.704299+00:00", "type": "free_roll", "payload": {"notation": "d10", "rolls": [7], "total": 7}}
+{"timestamp": "2025-10-05T11:30:45.076407+00:00", "type": "free_roll", "payload": {"notation": "d10", "rolls": [3], "total": 3}}
+{"timestamp": "2025-10-05T11:30:45.414379+00:00", "type": "free_roll", "payload": {"notation": "d8", "rolls": [5], "total": 5}}
+{"timestamp": "2025-10-05T11:30:46.128474+00:00", "type": "free_roll", "payload": {"notation": "d100", "rolls": [26], "total": 26}}
+{"timestamp": "2025-10-05T11:36:16.018480+00:00", "type": "event", "payload": {"prompt": "Based on the recent story beat, propose the next dramatic event.\nLatest scene: heal\nIdentify involved NPCs and stakes. Keep it under 5 sentences.", "response": "The air crackles with latent magic as Verdant Spire becomes the stage for an unexpected twist.", "event_id": "954c4bac-2c59-4ac2-b839-9cd6d5c8db8c"}}
+{"timestamp": "2025-10-05T11:36:16.047185+00:00", "type": "roll_request", "payload": {"actor": "Borin Emberforge", "action": "heal", "ability": "wisdom", "dice": "d20", "base_dc": 8, "adjusted_dc": 9, "difficulty_factor": 1.1, "narrative": "A hush falls over Verdant Spire moments before the spectral twins reveals an unsettling truth."}}
+{"timestamp": "2025-10-05T11:36:16.096258+00:00", "type": "player_action", "payload": {"character": "Borin Emberforge", "action": "heal", "event": "954c4bac-2c59-4ac2-b839-9cd6d5c8db8c", "dice": "d20"}}
+{"timestamp": "2025-10-05T11:36:23.283091+00:00", "type": "autosave", "payload": {"path": "D:\\repo\\trpg\\saves\\latest.json"}}
+{"timestamp": "2025-10-05T11:37:34.488933+00:00", "type": "session", "payload": {"status": "loaded", "source": "latest.json"}}
+{"timestamp": "2025-10-05T11:37:44.281928+00:00", "type": "autosave", "payload": {"path": "D:\\repo\\trpg\\saves\\latest.json"}}
+{"timestamp": "2025-10-05T12:31:54.292385+00:00", "type": "session", "payload": {"status": "loaded", "source": "latest.json"}}
+{"timestamp": "2025-10-05T12:32:06.508627+00:00", "type": "roll_resolution", "payload": {"character": "Borin Emberforge", "roll": 6, "modifier": 3, "total": 9, "dc": 9, "success": true, "difficulty_factor": 1.0, "difficulty_delta": 0.0, "response": "Resolve narrowly succeeds, turning the tide while a cloaked stranger watches in disbelief."}}
+{"timestamp": "2025-10-05T12:32:06.550779+00:00", "type": "dice_roll", "payload": {"character": "Borin Emberforge", "notation": "d20", "rolls": [6], "total": 6, "success": true}}
+{"timestamp": "2025-10-05T12:32:16.786698+00:00", "type": "autosave", "payload": {"path": "D:\\repo\\trpg\\saves\\latest.json"}}
+{"timestamp": "2025-10-05T12:33:32.724596+00:00", "type": "session", "payload": {"status": "loaded", "source": "latest.json"}}
+{"timestamp": "2025-10-05T12:35:18.425008+00:00", "type": "autosave", "payload": {"path": "D:\\repo\\trpg\\saves\\latest.json"}}
+{"timestamp": "2025-10-05T12:44:31.927581+00:00", "type": "session", "payload": {"status": "loaded", "source": "latest.json"}}
+{"timestamp": "2025-10-05T12:44:37.194331+00:00", "type": "autosave", "payload": {"path": "D:\\repo\\trpg\\saves\\latest.json"}}
+{"timestamp": "2025-10-05T12:44:41.641039+00:00", "type": "session", "payload": {"status": "loaded", "source": "latest.json"}}
+{"timestamp": "2025-10-05T12:44:45.738484+00:00", "type": "autosave", "payload": {"path": "D:\\repo\\trpg\\saves\\latest.json"}}
+{"timestamp": "2025-10-05T12:59:42.761598+00:00", "type": "session", "payload": {"status": "loaded", "source": "latest.json"}}
+{"timestamp": "2025-10-05T12:59:46.676792+00:00", "type": "autosave", "payload": {"path": "D:\\repo\\trpg\\saves\\latest.json"}}
