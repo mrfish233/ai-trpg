@@ -20,10 +20,11 @@ class TRPGGameMaster:
     """Main Game Master class that handles LLM interactions and game logic"""
 
     def __init__(self, api_key: Optional[str] = None):
-        self.api_key = api_key or os.getenv("OPENAI_API_KEY")
+        self.api_key = api_key or os.getenv("GROQ_API_KEY")
+        self.api_base = "https://api.groq.com/openai/v1"
         if HAS_OPENAI and self.api_key:
-            print("Has OpenAI API key")
-            self.client = OpenAI(api_key=self.api_key)
+            print("Has GROQ API key")
+            self.client = OpenAI(api_key=self.api_key, base_url=self.api_base)
         else:
             self.client = None
 
@@ -89,7 +90,7 @@ class TRPGGameMaster:
                 Keep it brief (2-3 sentences) and atmospheric."""
 
                 response = self.client.chat.completions.create(
-                    model="gpt-3.5-turbo",
+                    model="openai/gpt-oss-20b",
                     messages=[
                         {"role": "system", "content": "You are an creative RPG Game Master."},
                         {"role": "user", "content": prompt}
@@ -119,7 +120,7 @@ class TRPGGameMaster:
             try:
                 prompt = f"Create a brief RPG NPC ({npc_type}). Return only: name, personality trait, and one line of dialogue."
                 response = self.client.chat.completions.create(
-                    model="gpt-3.5-turbo",
+                    model="openai/gpt-oss-20b",
                     messages=[{"role": "user", "content": prompt}],
                     max_tokens=100,
                     temperature=0.9
