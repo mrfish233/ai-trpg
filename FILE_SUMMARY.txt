@@ -1,0 +1,52 @@
+# TRPG Program - File Summary
+
+## Core Files
+
+1. **trpg_game.py** (Main Program)
+   - ~27KB, 800+ lines
+   - Contains TRPGGameMaster and TRPGGUI classes
+   - Handles all game logic, LLM integration, GUI, and save/load
+
+## Character Files
+
+2. **character_elara.json** - Level 5 Wizard
+3. **character_thorin.json** - Level 5 Fighter  
+4. **character_sylvana.json** - Level 4 Ranger
+
+## Documentation
+
+5. **README.md** - Complete documentation
+6. **QUICKSTART.md** - Fast setup guide
+7. **requirements.txt** - Python dependencies
+
+## Examples
+
+8. **example_save.json** - Sample save file format
+
+## Runtime Generated Files
+
+- **trpg_save.json** - Created when you save games
+- **trpg_game.log** - Detailed event logging
+
+## Key Features Implemented
+
+✅ AI Game Master with LLM integration
+✅ Multi-player support with JSON character sheets
+✅ Interactive dialogue system with timestamps
+✅ GUI dice roller (d4, d6, d8, d10, d12, d20, d100)
+✅ Real-time player stats display
+✅ Dynamic difficulty adjustment (silent)
+✅ Comprehensive logging
+✅ Save/Load with complete game state
+
+## Installation & Running
+
+```bash
+# Install (optional LLM support)
+pip install openai
+
+# Run
+python trpg_game.py
+```
+
+All files are ready to use immediately!

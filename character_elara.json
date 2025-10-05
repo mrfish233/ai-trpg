@@ -1,0 +1,35 @@
+{
+  "name": "Elara the Mage",
+  "level": 5,
+  "class": "Wizard",
+  "hp": 28,
+  "max_hp": 28,
+  "stats": {
+    "strength": 8,
+    "dexterity": 12,
+    "constitution": 10,
+    "intelligence": 18,
+    "wisdom": 14,
+    "charisma": 11
+  },
+  "equipment": [
+    "Staff of Power",
+    "Spellbook",
+    "Robe of the Archmage",
+    "Healing Potion x3",
+    "Magic Focus"
+  ],
+  "spells": [
+    "Fireball",
+    "Lightning Bolt",
+    "Magic Missile",
+    "Shield",
+    "Detect Magic",
+    "Teleport"
+  ],
+  "skills": [
+    "Arcana",
+    "History",
+    "Investigation"
+  ]
+}

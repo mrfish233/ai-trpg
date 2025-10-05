@@ -1,0 +1,92 @@
+2025-10-05 19:40:06,769 - TRPG_GM - INFO - Game Master initialized
+2025-10-05 19:40:06,769 - TRPG_GM - INFO - Added player: Aragorn
+2025-10-05 19:40:06,770 - TRPG_GM - INFO - Dialogue: [SYSTEM] Aragorn has joined the game!
+2025-10-05 19:41:29,973 - TRPG_GM - INFO - Game Master initialized
+2025-10-05 19:41:29,973 - TRPG_GM - INFO - Added player: Aragorn
+2025-10-05 19:41:29,973 - TRPG_GM - INFO - Dialogue: [SYSTEM] Aragorn has joined the game!
+2025-10-05 19:42:02,085 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-6ee3face-49fc-4500-97f0-85795a4920a2', 'json_data': {'messages': [{'role': 'system', 'content': 'You are an creative RPG Game Master.'}, {'role': 'user', 'content': 'You are a Game Master for a tabletop RPG. Generate an engaging scene.\n                Context: \n                Current players: Aragorn\n                Keep it brief (2-3 sentences) and atmospheric.'}], 'model': 'gpt-3.5-turbo', 'max_tokens': 150, 'temperature': 0.8}}
+2025-10-05 19:42:02,103 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/chat/completions
+2025-10-05 19:42:02,105 - httpcore.connection - DEBUG - connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-10-05 19:42:02,128 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7fd4a092f950>
+2025-10-05 19:42:02,130 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7fd4a18f9150> server_hostname='api.openai.com' timeout=5.0
+2025-10-05 19:42:02,175 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7fd4a08bc7a0>
+2025-10-05 19:42:02,175 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-10-05 19:42:02,176 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-10-05 19:42:02,176 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-10-05 19:42:02,176 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-10-05 19:42:02,176 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-10-05 19:42:04,712 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sun, 05 Oct 2025 11:42:04 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'337'), (b'Connection', b'keep-alive'), (b'vary', b'Origin'), (b'x-request-id', b'req_7faf1f998fc045949d4b6b2581727655'), (b'x-envoy-upstream-service-time', b'125'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'Set-Cookie', b'__cf_bm=D.K203i_HZXC5MoZBaD4TKmrS259vmBLrnGN7mXQ_jY-1759664524-1.0.1.1-pqvQFwry4L5ZIp2eE3dJWKQSVxVJXiclpU7qtkw0_qOBW7i0YqknX9wvh8xDBxMlEXB2kmtHNtvJw2nbjnCkT2HgWt62GnzuMiwJjPCj.6Y; path=/; expires=Sun, 05-Oct-25 12:12:04 GMT; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Set-Cookie', b'_cfuvid=xZr0XCJy57YHxz3TEwLSgNEVsdqcT0vNauqLO4pDq3Q-1759664524464-0.0.1.1-604800000; path=/; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), (b'Server', b'cloudflare'), (b'CF-RAY', b'989ca73e992bf083-KHH'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-10-05 19:42:04,716 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-05 19:42:04,717 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-10-05 19:42:04,717 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-10-05 19:42:04,717 - httpcore.http11 - DEBUG - response_closed.started
+2025-10-05 19:42:04,718 - httpcore.http11 - DEBUG - response_closed.complete
+2025-10-05 19:42:04,718 - openai._base_client - DEBUG - HTTP Response: POST https://api.openai.com/v1/chat/completions "429 Too Many Requests" Headers([('date', 'Sun, 05 Oct 2025 11:42:04 GMT'), ('content-type', 'application/json; charset=utf-8'), ('content-length', '337'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('x-request-id', 'req_7faf1f998fc045949d4b6b2581727655'), ('x-envoy-upstream-service-time', '125'), ('x-openai-proxy-wasm', 'v0.1'), ('cf-cache-status', 'DYNAMIC'), ('set-cookie', '__cf_bm=D.K203i_HZXC5MoZBaD4TKmrS259vmBLrnGN7mXQ_jY-1759664524-1.0.1.1-pqvQFwry4L5ZIp2eE3dJWKQSVxVJXiclpU7qtkw0_qOBW7i0YqknX9wvh8xDBxMlEXB2kmtHNtvJw2nbjnCkT2HgWt62GnzuMiwJjPCj.6Y; path=/; expires=Sun, 05-Oct-25 12:12:04 GMT; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), ('strict-transport-security', 'max-age=31536000; includeSubDomains; preload'), ('x-content-type-options', 'nosniff'), ('set-cookie', '_cfuvid=xZr0XCJy57YHxz3TEwLSgNEVsdqcT0vNauqLO4pDq3Q-1759664524464-0.0.1.1-604800000; path=/; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), ('server', 'cloudflare'), ('cf-ray', '989ca73e992bf083-KHH'), ('alt-svc', 'h3=":443"; ma=86400')])
+2025-10-05 19:42:04,719 - openai._base_client - DEBUG - request_id: req_7faf1f998fc045949d4b6b2581727655
+2025-10-05 19:42:04,719 - openai._base_client - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "/home/fish/trpg/venv/lib/python3.12/site-packages/openai/_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "/home/fish/trpg/venv/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.openai.com/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2025-10-05 19:42:04,726 - openai._base_client - DEBUG - Retrying due to status code 429
+2025-10-05 19:42:04,726 - openai._base_client - DEBUG - 2 retries left
+2025-10-05 19:42:04,727 - openai._base_client - INFO - Retrying request to /chat/completions in 0.435813 seconds
+2025-10-05 19:42:05,164 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-6ee3face-49fc-4500-97f0-85795a4920a2', 'json_data': {'messages': [{'role': 'system', 'content': 'You are an creative RPG Game Master.'}, {'role': 'user', 'content': 'You are a Game Master for a tabletop RPG. Generate an engaging scene.\n                Context: \n                Current players: Aragorn\n                Keep it brief (2-3 sentences) and atmospheric.'}], 'model': 'gpt-3.5-turbo', 'max_tokens': 150, 'temperature': 0.8}}
+2025-10-05 19:42:05,166 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/chat/completions
+2025-10-05 19:42:05,166 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-10-05 19:42:05,167 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-10-05 19:42:05,167 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-10-05 19:42:05,167 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-10-05 19:42:05,167 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-10-05 19:42:05,413 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sun, 05 Oct 2025 11:42:05 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'337'), (b'Connection', b'keep-alive'), (b'vary', b'Origin'), (b'x-request-id', b'req_3a1130f2e1ca458b89085f42fca6ac0a'), (b'x-envoy-upstream-service-time', b'3'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Server', b'cloudflare'), (b'CF-RAY', b'989ca7514c66f083-KHH'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-10-05 19:42:05,413 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-05 19:42:05,413 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-10-05 19:42:05,413 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-10-05 19:42:05,413 - httpcore.http11 - DEBUG - response_closed.started
+2025-10-05 19:42:05,414 - httpcore.http11 - DEBUG - response_closed.complete
+2025-10-05 19:42:05,414 - openai._base_client - DEBUG - HTTP Response: POST https://api.openai.com/v1/chat/completions "429 Too Many Requests" Headers({'date': 'Sun, 05 Oct 2025 11:42:05 GMT', 'content-type': 'application/json; charset=utf-8', 'content-length': '337', 'connection': 'keep-alive', 'vary': 'Origin', 'x-request-id': 'req_3a1130f2e1ca458b89085f42fca6ac0a', 'x-envoy-upstream-service-time': '3', 'x-openai-proxy-wasm': 'v0.1', 'cf-cache-status': 'DYNAMIC', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'x-content-type-options': 'nosniff', 'server': 'cloudflare', 'cf-ray': '989ca7514c66f083-KHH', 'alt-svc': 'h3=":443"; ma=86400'})
+2025-10-05 19:42:05,414 - openai._base_client - DEBUG - request_id: req_3a1130f2e1ca458b89085f42fca6ac0a
+2025-10-05 19:42:05,415 - openai._base_client - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "/home/fish/trpg/venv/lib/python3.12/site-packages/openai/_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "/home/fish/trpg/venv/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.openai.com/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2025-10-05 19:42:05,415 - openai._base_client - DEBUG - Retrying due to status code 429
+2025-10-05 19:42:05,415 - openai._base_client - DEBUG - 1 retry left
+2025-10-05 19:42:05,415 - openai._base_client - INFO - Retrying request to /chat/completions in 0.772568 seconds
+2025-10-05 19:42:06,189 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-6ee3face-49fc-4500-97f0-85795a4920a2', 'json_data': {'messages': [{'role': 'system', 'content': 'You are an creative RPG Game Master.'}, {'role': 'user', 'content': 'You are a Game Master for a tabletop RPG. Generate an engaging scene.\n                Context: \n                Current players: Aragorn\n                Keep it brief (2-3 sentences) and atmospheric.'}], 'model': 'gpt-3.5-turbo', 'max_tokens': 150, 'temperature': 0.8}}
+2025-10-05 19:42:06,191 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/chat/completions
+2025-10-05 19:42:06,191 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-10-05 19:42:06,192 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-10-05 19:42:06,192 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-10-05 19:42:06,192 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-10-05 19:42:06,192 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-10-05 19:42:07,323 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sun, 05 Oct 2025 11:42:07 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'337'), (b'Connection', b'keep-alive'), (b'vary', b'Origin'), (b'x-request-id', b'req_68af65a95fbc41ae8a0b6cd5719bfdf2'), (b'x-envoy-upstream-service-time', b'146'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Server', b'cloudflare'), (b'CF-RAY', b'989ca757eb53f083-KHH'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-10-05 19:42:07,324 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-05 19:42:07,324 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-10-05 19:42:07,324 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-10-05 19:42:07,324 - httpcore.http11 - DEBUG - response_closed.started
+2025-10-05 19:42:07,324 - httpcore.http11 - DEBUG - response_closed.complete
+2025-10-05 19:42:07,324 - openai._base_client - DEBUG - HTTP Response: POST https://api.openai.com/v1/chat/completions "429 Too Many Requests" Headers({'date': 'Sun, 05 Oct 2025 11:42:07 GMT', 'content-type': 'application/json; charset=utf-8', 'content-length': '337', 'connection': 'keep-alive', 'vary': 'Origin', 'x-request-id': 'req_68af65a95fbc41ae8a0b6cd5719bfdf2', 'x-envoy-upstream-service-time': '146', 'x-openai-proxy-wasm': 'v0.1', 'cf-cache-status': 'DYNAMIC', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'x-content-type-options': 'nosniff', 'server': 'cloudflare', 'cf-ray': '989ca757eb53f083-KHH', 'alt-svc': 'h3=":443"; ma=86400'})
+2025-10-05 19:42:07,324 - openai._base_client - DEBUG - request_id: req_68af65a95fbc41ae8a0b6cd5719bfdf2
+2025-10-05 19:42:07,324 - openai._base_client - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "/home/fish/trpg/venv/lib/python3.12/site-packages/openai/_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "/home/fish/trpg/venv/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.openai.com/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2025-10-05 19:42:07,325 - openai._base_client - DEBUG - Re-raising status error
+2025-10-05 19:42:07,328 - TRPG_GM - ERROR - LLM scene generation failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-05 19:42:07,328 - TRPG_GM - INFO - Dialogue: [GM] You find yourselves at a crossroads. What will you do?
+2025-10-05 19:44:46,788 - TRPG_GM - INFO - Dialogue: [GM] Aragorn Walk forward successfully!
+2025-10-05 19:45:09,908 - TRPG_GM - INFO - Dialogue: [GM] Aragorn Look around successfully!
+2025-10-05 20:31:26,674 - httpcore.connection - DEBUG - close.started
+2025-10-05 20:31:26,715 - httpcore.connection - DEBUG - close.complete

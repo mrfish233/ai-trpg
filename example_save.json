@@ -1,0 +1,62 @@
+{
+  "save_timestamp": "2025-10-05T18:55:23.123456",
+  "game_state": {
+    "players": {
+      "Elara the Mage": {
+        "name": "Elara the Mage",
+        "level": 5,
+        "hp": 25,
+        "max_hp": 28,
+        "stats": {
+          "strength": 8,
+          "dexterity": 12,
+          "constitution": 10,
+          "intelligence": 18,
+          "wisdom": 14,
+          "charisma": 11
+        }
+      }
+    },
+    "current_scene": "You stand at the entrance of an ancient dungeon. Moss covers the stone walls.",
+    "npcs": [
+      {
+        "name": "Old Hermit",
+        "description": "A wizened old man who knows the dungeon's secrets"
+      }
+    ],
+    "dialogue_history": [
+      {
+        "timestamp": "2025-10-05T18:50:00.000000",
+        "message": "[SYSTEM] Game started!"
+      },
+      {
+        "timestamp": "2025-10-05T18:51:23.456789",
+        "message": "[GM] You stand at the entrance of an ancient dungeon..."
+      },
+      {
+        "timestamp": "2025-10-05T18:52:15.123456",
+        "message": "[PLAYER] Elara the Mage: I cast detect magic"
+      },
+      {
+        "timestamp": "2025-10-05T18:52:16.234567",
+        "message": "[DICE] Elara the Mage rolled 15 + 4 = 19 vs DC 12 - SUCCESS!"
+      }
+    ],
+    "events": [
+      {
+        "type": "dice_roll",
+        "data": {
+          "player": "Elara the Mage",
+          "roll": 15,
+          "modifier": 4,
+          "total": 19,
+          "difficulty": 12,
+          "success": true,
+          "timestamp": "2025-10-05T18:52:16.234567"
+        }
+      }
+    ],
+    "difficulty_modifier": 0.0,
+    "session_start": "2025-10-05T18:50:00.000000"
+  }
+}

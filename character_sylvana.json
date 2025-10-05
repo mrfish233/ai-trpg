@@ -1,0 +1,34 @@
+{
+  "name": "Sylvana Swiftarrow",
+  "level": 4,
+  "class": "Ranger",
+  "hp": 32,
+  "max_hp": 32,
+  "stats": {
+    "strength": 12,
+    "dexterity": 17,
+    "constitution": 13,
+    "intelligence": 11,
+    "wisdom": 15,
+    "charisma": 10
+  },
+  "equipment": [
+    "Longbow +1",
+    "Quiver with 40 arrows",
+    "Leather Armor",
+    "Dual Daggers",
+    "Healing Potion x2",
+    "Survival Kit"
+  ],
+  "spells": [
+    "Hunter's Mark",
+    "Cure Wounds",
+    "Speak with Animals"
+  ],
+  "skills": [
+    "Survival",
+    "Stealth",
+    "Animal Handling",
+    "Perception"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Thorin Ironhammer",
+  "level": 5,
+  "class": "Fighter",
+  "hp": 45,
+  "max_hp": 45,
+  "stats": {
+    "strength": 16,
+    "dexterity": 10,
+    "constitution": 15,
+    "intelligence": 9,
+    "wisdom": 12,
+    "charisma": 10
+  },
+  "equipment": [
+    "Warhammer +1",
+    "Full Plate Armor",
+    "Shield",
+    "Healing Potion x2",
+    "Rope (50ft)"
+  ],
+  "spells": [],
+  "skills": [
+    "Athletics",
+    "Intimidation",
+    "Perception"
+  ]
+}
